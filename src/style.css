@@ -1,0 +1,176 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+    padding: 0;
+      box-sizing: border-box;
+      }
+
+      body {
+        font-family: 'Inter', sans-serif;
+        }
+
+        button {
+          font: inherit;
+            cursor: pointer;
+              border: none;
+              }
+
+              .app {
+                min-height: 100vh;
+                  transition: 0.2s ease;
+                  }
+
+                  .dark {
+                    background: #101010;
+                      color: #f5f5f5;
+                      }
+
+                      .light {
+                        background: #fafafa;
+                          color: #171717;
+                          }
+
+                          .topbar {
+                            height: 70px;
+                              padding: 0 7%;
+                                display: flex;
+                                  align-items: center;
+                                    justify-content: space-between;
+                                      border-bottom: 1px solid #333333;
+                                      }
+
+                                      .light .topbar {
+                                        border-color: #e5e5e5;
+                                        }
+
+                                        .topbar h1 {
+                                          font-size: 27px;
+                                            font-weight: 800;
+                                              letter-spacing: -1.5px;
+                                              }
+
+                                              .topbar h1 span {
+                                                color: #999;
+                                                }
+
+                                                .topbar button {
+                                                  background: transparent;
+                                                    font-size: 20px;
+                                                    }
+
+                                                    .navigation {
+                                                      display: flex;
+                                                        gap: 8px;
+                                                          padding: 16px 7%;
+                                                            overflow-x: auto;
+                                                              border-bottom: 1px solid #333333;
+                                                              }
+
+                                                              .light .navigation {
+                                                                border-color: #e5e5e5;
+                                                                }
+
+                                                                .navigation button {
+                                                                  padding: 10px 16px;
+                                                                    border-radius: 9px;
+                                                                      white-space: nowrap;
+                                                                        color: #999;
+                                                                          background: transparent;
+                                                                            font-size: 13px;
+                                                                            }
+
+                                                                            .navigation button.active {
+                                                                              background: #eeeeee;
+                                                                                color: #111;
+                                                                                  font-weight: 700;
+                                                                                  }
+
+                                                                                  .dark .navigation button.active {
+                                                                                    background: #f0f0f0;
+                                                                                      color: #111;
+                                                                                      }
+
+                                                                                      .content {
+                                                                                        max-width: 760px;
+                                                                                          margin: 40px auto;
+                                                                                            padding: 0 20px;
+                                                                                            }
+
+                                                                                            .content h2 {
+                                                                                              font-size: 28px;
+                                                                                                margin-bottom: 8px;
+                                                                                                }
+
+                                                                                                .content > p {
+                                                                                                  color: #999;
+                                                                                                    font-size: 14px;
+                                                                                                      margin-bottom: 28px;
+                                                                                                      }
+
+                                                                                                      .welcome {
+                                                                                                        padding: 28px;
+                                                                                                          border: 1px solid #444;
+                                                                                                            border-radius: 15px;
+                                                                                                              margin-bottom: 20px;
+                                                                                                                background: #191919;
+                                                                                                                }
+
+                                                                                                                .light .welcome {
+                                                                                                                  background: #fff;
+                                                                                                                    border-color: #e5e5e5;
+                                                                                                                    }
+
+                                                                                                                    .welcome h3 {
+                                                                                                                      font-size: 20px;
+                                                                                                                        margin-bottom: 9px;
+                                                                                                                        }
+
+                                                                                                                        .welcome p {
+                                                                                                                          color: #999;
+                                                                                                                            font-size: 14px;
+                                                                                                                            }
+
+                                                                                                                            .post {
+                                                                                                                              padding: 24px;
+                                                                                                                                border: 1px solid #444;
+                                                                                                                                  border-radius: 14px;
+                                                                                                                                    margin-bottom: 16px;
+                                                                                                                                      background: #191919;
+                                                                                                                                      }
+
+                                                                                                                                      .light .post {
+                                                                                                                                        background: #fff;
+                                                                                                                                          border-color: #e5e5e5;
+                                                                                                                                          }
+
+                                                                                                                                          .post strong {
+                                                                                                                                            font-size: 14px;
+                                                                                                                                            }
+
+                                                                                                                                            .post p {
+                                                                                                                                              font-size: 14px;
+                                                                                                                                                line-height: 1.6;
+                                                                                                                                                  margin: 16px 0;
+                                                                                                                                                  }
+
+                                                                                                                                                  .post span {
+                                                                                                                                                    color: #999;
+                                                                                                                                                      font-size: 12px;
+                                                                                                                                                      }
+
+                                                                                                                                                      @media (max-width: 600px) {
+                                                                                                                                                        .topbar {
+                                                                                                                                                            padding: 0 20px;
+                                                                                                                                                              }
+
+                                                                                                                                                                .navigation {
+                                                                                                                                                                    padding: 12px 16px;
+                                                                                                                                                                      }
+
+                                                                                                                                                                        .content {
+                                                                                                                                                                            margin: 28px auto;
+                                                                                                                                                                              }
+                                                                                                                                                                              }
+                                                                                                                                                                              
